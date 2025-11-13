@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: 'Oswald', sans-serif;
+  color: #1f2937;
+  background-color: #f7f5f2;
+}
+
+.milky-surface {
+  background-color: #f7f5f2;
+  background-image: radial-gradient(rgba(18, 18, 18, 0.05) 1px, transparent 0),
+    radial-gradient(rgba(18, 18, 18, 0.035) 1px, transparent 0);
+  background-size: 28px 28px, 42px 42px;
+  background-position: 0 0, 14px 14px;
+}
